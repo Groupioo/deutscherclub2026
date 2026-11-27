@@ -34,7 +34,7 @@
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
   <style>
     body {
@@ -52,6 +52,10 @@
 
     .btn-glow {
       animation: pulse-glow 2.5s infinite ease-in-out;
+    }
+
+    .badge-18-glow {
+      box-shadow: 0 0 28px rgba(244, 63, 94, 0.55), inset 0 0 12px rgba(255, 255, 255, 0.12);
     }
 
     .fade-in {
@@ -104,10 +108,11 @@
       id="age-gate-card"
       class="fade-in w-full max-w-md rounded-3xl border border-white/15 bg-neutral-900/35 p-7 sm:p-10 text-center shadow-[0_12px_40px_rgba(0,0,0,0.45)] backdrop-blur-md transition-all duration-300"
     >
-      <!-- +18 Abzeichen -->
-      <div class="mx-auto mb-5 inline-flex items-center gap-2 rounded-full border border-rose-500/45 bg-rose-500/20 px-4 py-1.5 text-xs font-bold tracking-widest text-rose-200 uppercase backdrop-blur-sm">
-        <span class="h-2 w-2 rounded-full bg-rose-500 animate-ping"></span>
-          Exklusiver Inhalt +18
+      <!-- Großes und gut sichtbares +18 Icon -->
+      <div class="mx-auto mb-5 flex h-20 w-20 sm:h-24 sm:w-24 items-center justify-center rounded-full border-2 border-rose-400/80 bg-gradient-to-br from-rose-600/85 to-red-700/85 badge-18-glow backdrop-blur-sm">
+        <span class="text-3xl sm:text-4xl font-black tracking-tight text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.75)]">
+          +18
+        </span>
       </div>
 
       <!-- Haupttitel -->
@@ -117,7 +122,7 @@
 
       <!-- Hinweistext -->
       <p class="mb-8 text-sm sm:text-base leading-relaxed text-neutral-100 drop-shadow-[0_1px_6px_rgba(0,0,0,0.85)]">
-        Diese Website enthält Inhalte, die ausschließlich für Erwachsene bestimmt sind. Bitte bestätige, dass du mindestens <strong class="text-white font-semibold">18 Jahre alt</strong>
+        Diese Website enthält Inhalte, die ausschließlich für Erwachsene bestimmt sind. Bitte bestätige, dass du mindestens <strong class="text-white font-semibold">18 Jahre</strong> alt oder in deinem Land volljährig bist.
       </p>
 
       <!-- Hauptbutton -->
